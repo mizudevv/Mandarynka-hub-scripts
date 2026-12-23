@@ -1,0 +1,3 @@
+if game.PlaceId == 11653088948 then
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Blur3kk/Mandarynka-HUB-ROBLOX-SCRIPT/refs/heads/main/jurassic%20blocky"))() -- jurassic blocky
+end
